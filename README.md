@@ -19,3 +19,4 @@ Edit and Delete buttons appear on each item. Students see everything read-only.
 - Passwords live only in Netlify environment variables, never in the page.
 - Login lasts 12 hours. Change ADMIN_USERS and redeploy to remove an admin.
 - Local test: npm i -g netlify-cli, then run: netlify dev
+  
